@@ -1,4 +1,0 @@
-# Python 3.12 is required for this project.
-numpy==1.26.*
-scipy==1.11.*
-pandas==2.1.*
